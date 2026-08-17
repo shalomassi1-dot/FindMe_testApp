@@ -1,0 +1,6 @@
+{
+  "name": "Find Me - Services & Artisans",
+  "description": "Application mobile iOS & Android de mise en relation de confiance avec des artisans et prestataires qualifiés et vérifiés (Plomberie, Électricité, Ménage, etc.).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
